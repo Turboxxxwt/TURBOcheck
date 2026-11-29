@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">取件助手</string>
+
+    <!-- 桌面长按图标快捷入口 -->
+    <string name="shortcut_pdd_short">拼多多身份码</string>
+    <string name="shortcut_pdd_long">打开拼多多取件身份码</string>
+    <string name="shortcut_taobao_short">淘宝身份码</string>
+    <string name="shortcut_taobao_long">打开淘宝菜鸟驿站身份码</string>
+    <string name="shortcut_scan_short">微信扫一扫</string>
+    <string name="shortcut_scan_long">打开微信扫一扫取件</string>
+    <string name="shortcut_disabled">该快捷方式暂不可用</string>
+</resources>

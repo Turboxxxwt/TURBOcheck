@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 拼多多身份码：桌面长按图标可直接进入 -->
+    <shortcut
+        android:shortcutId="pdd_identity"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_pdd"
+        android:shortcutShortLabel="@string/shortcut_pdd_short"
+        android:shortcutLongLabel="@string/shortcut_pdd_long"
+        android:shortcutDisabledMessage="@string/shortcut_disabled">
+        <intent
+            android:action="com.student.qujian.SHORTCUT_PDD"
+            android:targetPackage="com.student.qujian"
+            android:targetClass="com.student.qujian.MainActivity" />
+    </shortcut>
+
+    <!-- 淘宝菜鸟驿站身份码 -->
+    <shortcut
+        android:shortcutId="taobao_identity"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_taobao"
+        android:shortcutShortLabel="@string/shortcut_taobao_short"
+        android:shortcutLongLabel="@string/shortcut_taobao_long"
+        android:shortcutDisabledMessage="@string/shortcut_disabled">
+        <intent
+            android:action="com.student.qujian.SHORTCUT_TAOBAO"
+            android:targetPackage="com.student.qujian"
+            android:targetClass="com.student.qujian.MainActivity" />
+    </shortcut>
+
+    <!-- 微信扫一扫：桌面长按图标可直接进入 -->
+    <shortcut
+        android:shortcutId="wechat_scan"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_scan"
+        android:shortcutShortLabel="@string/shortcut_scan_short"
+        android:shortcutLongLabel="@string/shortcut_scan_long"
+        android:shortcutDisabledMessage="@string/shortcut_disabled">
+        <intent
+            android:action="com.student.qujian.SHORTCUT_SCAN"
+            android:targetPackage="com.student.qujian"
+            android:targetClass="com.student.qujian.MainActivity" />
+    </shortcut>
+</shortcuts>

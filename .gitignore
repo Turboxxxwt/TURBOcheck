@@ -1,0 +1,43 @@
+# 本地环境配置（含本机 SDK 路径，不应提交）
+local.properties
+
+# Gradle / Kotlin 构建缓存与产物
+.gradle/
+.kotlin/
+build/
+app/build/
+.cxx/
+
+# IDE 配置
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Node / Remotion 视频工程：依赖与缓存不入库（体积巨大）
+node_modules/
+.remotion/
+
+# 视频抽检帧与中间产物
+video/**/out/qa/
+video/**/out/*.png
+video/**/out/promo.mp4
+video/**/out/promo-nobgm.mp4
+
+# node_modules 本地软链（依赖不入库）
+video/**/node_modules
+
+# 网页端 / 图标候选稿 / 早期视频草稿（非最终交付物）
+site/
+logo-candidates/
+取件助手-网页版.html
+iOS上架与移植评估.md
+video/qujian-concept/
+video/qujian-feature/
+video/qujian-v33-real/
+video/shotcraft-promo/
+video/*.mp4
